@@ -1,0 +1,3 @@
+# Optional: copy to .dev.vars for local Workers previews.
+# The app's public connection settings stay in .env.local.
+NEXTJS_ENV=development
