@@ -11,9 +11,10 @@
     "format": "prettier --write app components lib scripts tests *.ts *.json README.md",
     "test:unit": "node --import tsx --test tests/unit/*.test.ts",
     "cf:build": "node scripts/check-cloudflare-env.mjs && opennextjs-cloudflare build",
-    "cf:preview": "opennextjs-cloudflare preview --port 3001",
+    "cf:preview": "opennextjs-cloudflare preview",
     "cf:deploy": "opennextjs-cloudflare deploy -- --keep-vars",
-    "cf:check": "wrangler deploy --dry-run --outdir .wrangler/dry-run"
+    "cf:check": "wrangler deploy --dry-run --outdir .wrangler/dry-run",
+    "test:worker": "ONWARD_WORKER_TEST=1 ONWARD_PRODUCTION_TEST=1 ONWARD_CONFIGURED_TEST=1 playwright test"
   },
   "dependencies": {
     "@fontsource/dm-sans": "6.0.0",
@@ -43,5 +44,8 @@
   },
   "engines": {
     "node": "24.x"
+  },
+  "overrides": {
+    "terser": "5.51.4"
   }
 }

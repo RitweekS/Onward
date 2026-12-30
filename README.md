@@ -22,7 +22,7 @@ Deploy to a host that supports the Next.js runtime. The build generates a servic
 
 `npm start` runs the Next.js server. Set `PORT` to change its default port (3001). See [Supabase setup](SUPABASE_SETUP.md) for environment variables, the database migration, Google OAuth, and local-data import.
 
-For GitHub → Vercel deployment, follow [DEPLOYMENT.md](DEPLOYMENT.md).
+For GitHub → Cloudflare Workers deployment, follow [DEPLOYMENT.md](DEPLOYMENT.md). Run `npm run cf:build` to build with OpenNext, `npm run cf:check` for a deployment dry run, and `npm run cf:preview -- --port 3001` for a local Workers preview.
 
 ## Included
 

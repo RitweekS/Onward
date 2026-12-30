@@ -11,12 +11,12 @@
     "binding": "ASSETS",
     "html_handling": "none",
     "not_found_handling": "none",
-    "run_worker_first": ["/", "/login", "/auth/*", "/api/*"]
+    "run_worker_first": ["/", "/login", "/auth/*", "/api/*"],
   },
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "onward"
-    }
-  ]
+      "service": "onward",
+    },
+  ],
 }
