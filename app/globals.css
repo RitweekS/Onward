@@ -4364,6 +4364,9 @@ summary {
     height: 62px;
     padding: 0 20px;
     background: var(--bg);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: none;
   }
   .mobile-brand {
     font-size: 25px;
@@ -4624,8 +4627,9 @@ summary {
     min-height: 28px;
   }
   .mobile-nav {
-    background: #fffefaf5;
-    backdrop-filter: blur(12px);
+    background: #fffefa;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
     border-top: 1px solid #dfe4d5;
     padding-top: 8px;
     box-shadow: 0 -4px 18px #24392f05;
@@ -4822,7 +4826,7 @@ summary {
     font-size: 36px;
   }
   [data-theme="dark"] .mobile-nav {
-    background: #1d2e24f5;
+    background: #1d2e24;
     border-color: var(--border);
   }
 }
